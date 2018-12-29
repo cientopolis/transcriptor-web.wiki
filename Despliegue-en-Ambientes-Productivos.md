@@ -1,5 +1,5 @@
 ### Requerimientos
-- transcriptor-backend instalado en modo productivo(guía)
+- transcriptor-backend instalado en modo productivo ([guía](https://github.com/cientopolis/transcriptor-backend/wiki/Despliegue-en-Ambientes-Productivos))
 - npm
 - Angular CLI
 
