@@ -67,7 +67,7 @@ Listen 80
 
 Reiniciamos el servicio apache2
 ```
-$ sudo systemctl stop apache2
+$ sudo systemctl restart apache2
 ```
 
 #### Ingresamos al sitio
